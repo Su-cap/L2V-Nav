@@ -1,0 +1,10 @@
+habitat_baselines:
+  rl:
+    ppo:
+      goal_backbone: none
+      backbone: fast_resnet9
+      pretrained_module_dir: "ckpt/"
+      load_pretrained_module_weights: True
+      candidate_similarity_threshold: 0.6
+      stochastic_verification_probability: 0.5
+  num_environments: 10
